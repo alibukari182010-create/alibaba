@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>😈</title>
+  <style>
+    html, body {
+      margin: 0;
+      width: 100%;
+      height: 100%;
+      background: black;
+      cursor: none;
+    }
+    #hint {
+      position: fixed;
+      bottom: 20px;
+      width: 100%;
+      text-align: center;
+      color: #555;
+      font-family: Arial, sans-serif;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <div id="hint">Press ESC to exit</div>
+
+  <script>
+    document.documentElement.requestFullscreen?.();
+
+    document.addEventListener("fullscreenchange", () => {
+      if (!document.fullscreenElement) {
+        window.location.href = "about:blank";
+      }
+    });
+  </script>
+</body>
+</html>
